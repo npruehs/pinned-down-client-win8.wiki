@@ -7,7 +7,6 @@
 * Facebook Header: 851 x 315
 * Twitter Profile: 400 x 400
 * Twitter Header: 1500 x 500
-* Twitter Theme Color
 
 Reddit
 YouTube
@@ -26,3 +25,4 @@ App Icons
 ### Resources
 
 * https://www.facebook.com/help/125379114252045
+* https://support.twitter.com/articles/127871-customizing-your-profile
