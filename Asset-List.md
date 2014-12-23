@@ -11,7 +11,6 @@
 * Google+ Cover: 1080 x 608
 * YouTube Channel Art: 2560 X 1440 ([Photoshop Template](https://storage.googleapis.com/support-kms-prod/SNP_C806A91A0D63EB04E3814E2D7AF07C58FCD4_2990562_en_v2))
 
-Reddit
 
 App Icons
 
