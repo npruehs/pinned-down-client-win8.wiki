@@ -9,9 +9,9 @@
 * Twitter Header: 1500 x 500
 * Google+ Profile: 250 x 250
 * Google+ Cover: 1080 x 608
+* YouTube Channel Art: 2560 X 1440 ([Photoshop Template](https://storage.googleapis.com/support-kms-prod/SNP_C806A91A0D63EB04E3814E2D7AF07C58FCD4_2990562_en_v2))
 
 Reddit
-YouTube
 
 App Icons
 
@@ -28,3 +28,4 @@ App Icons
 * https://www.facebook.com/help/125379114252045
 * https://support.twitter.com/articles/127871-customizing-your-profile
 * https://support.google.com/plus/answer/1057172?hl=en
+* https://support.google.com/youtube/answer/2972003?topic=16630&ctx=topic&hl=en
