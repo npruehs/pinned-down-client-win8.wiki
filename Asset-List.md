@@ -1,6 +1,8 @@
 ## Logos
 
-Website
+### Dimensions
+
+* Website Header: 954 × 1300
 
 Reddit
 YouTube
@@ -10,7 +12,7 @@ Facebook
 
 App Icons
 
-## Design Guidelines
+### Design Guidelines
 
 * Limit colors to avoid looking too generic: Three dominant colors or less.
 * Ask Microsoft for feedback.
