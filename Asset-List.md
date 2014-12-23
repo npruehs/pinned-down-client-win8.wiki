@@ -7,10 +7,11 @@
 * Facebook Header: 851 x 315
 * Twitter Profile: 400 x 400
 * Twitter Header: 1500 x 500
+* Google+ Profile: 250 x 250
+* Google+ Cover: 1080 x 608
 
 Reddit
 YouTube
-Google+
 
 App Icons
 
@@ -26,3 +27,4 @@ App Icons
 
 * https://www.facebook.com/help/125379114252045
 * https://support.twitter.com/articles/127871-customizing-your-profile
+* https://support.google.com/plus/answer/1057172?hl=en
