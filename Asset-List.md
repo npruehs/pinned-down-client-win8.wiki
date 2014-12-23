@@ -10,7 +10,14 @@
 * Google+ Profile: 250 x 250
 * Google+ Cover: 1080 x 608
 * YouTube Channel Art: 2560 X 1440 ([Photoshop Template](https://storage.googleapis.com/support-kms-prod/SNP_C806A91A0D63EB04E3814E2D7AF07C58FCD4_2990562_en_v2))
-
+* Windows 8 App Square Logo: 310 x 310
+* Windows 8 App Wide Logo: 310 x 150
+* Windows 8 App Splash Screen: 620 x 300
+* Windows 8 Store Promo Images:
+    * 414 x 180
+    * 414 x 468
+    * 558 x 756
+    * 846 x 468
 
 App Icons
 
