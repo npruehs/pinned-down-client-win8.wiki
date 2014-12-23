@@ -19,8 +19,6 @@
     * 558 x 756
     * 846 x 468
 
-App Icons
-
 ### Design Guidelines
 
 * Limit colors to avoid looking too generic: Three dominant colors or less.
