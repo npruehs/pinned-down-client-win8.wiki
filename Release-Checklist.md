@@ -1,6 +1,7 @@
 1. Use correct branch
 1. Update version number
 1. Check log level
+1. Check analytics
 1. Unit Tests
 1. Cppcheck
 1. WACK
