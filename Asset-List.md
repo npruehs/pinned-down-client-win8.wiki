@@ -25,7 +25,7 @@
 * Ask Microsoft for feedback.
 * Test icon in store screenshots and check if it catches the eye.
 * Don't waste time with tiny details.
-* Should be connected to tile _somehow_.
+* Should be connected to title of the game _somehow_.
 
 ### Resources
 
